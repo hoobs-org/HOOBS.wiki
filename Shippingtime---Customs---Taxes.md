@@ -1,14 +1,20 @@
 **Order Processing:**
+
 Monday-Friday 1 Workingday
 
 **Estimated Shipping Time:**
+
 European Union - 3 Workingdays
+
 Outside European Union  - 5 Workingdays
+
 North America - 5 Workingdays
+
 Ozeania - 7 Workingdays
 
-**Attention - Customs **
+**Attention - Customs**
 The duration and customs clearance depends on the shipping destination.
+
 Each country customs handle this differently. This may cause a delivery delay from days up to 1-2 weeks
 
 **Taxes**
