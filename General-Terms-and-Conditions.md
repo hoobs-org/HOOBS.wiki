@@ -39,57 +39,16 @@ ANY SUPPLIER PRODUCT DELIVERED HEREUNDER AND THEN RETURNED TO CUSTOMER OPENED BY
 #### 12. Warranty
 The customer promises to inspect delivered goods immediately on arrival to ensure that they are in order, complete and in perfect condition. Damage to delivered goods must be reported to hoobs.org as quickly as possible but within 5 calendar days of delivery at the latest. Otherwise it will be assumed that the delivery has been accepted by the customer. The products supplied are not certified for use with products of Apple Switzerland AG (Apple Switzerland SA, Apple Switzerland Ltd) or Apple Inc. (hereinafter Apple). Hoobs.ch assumes no liability for wrong use of delivered products in connection with products from Apple. A warranty for legal deficiencies is excluded.Compensation claims based on impossibility of performance, breach of contract, mistakes in making the contract or unlawful action are excluded unless deliberate or grossly negligent action is involved. Liability for indirect damage and consequent damage arising from use, through mistakes or loss of performance, is excluded. Warranty claims against hoobs.org may be made only by the immediate purchaser and are not assignable. The warranty period is 2 years from the date of registration of the product during installation (first use).
 
-#### 13. Subcription
-Your support subscription will continue monthly until terminated. In order to use our services, you must provide a current, valid and accepted payment method that you may update from time to time (“Payment Method”). Unless you cancel your subscription before the monthly billing date, you authorize us to charge you the subscription fee for the following month according to your payment method (see “Cancellation” below). For detailed information about your subscription, you can reach our support team at any time on our Website.
 
-#### 13.1 Subscription payment Schedule
-The subscription fee for our services and any other fees you incur in connection with your use of our services (for example, taxes and possible transaction fees) will be charged to you monthly on the day on which you have unsubscribed. In some cases, your payment date may change. For example, if your payment was unsuccessful, or if your subscription started on a day that is not monthly.
-
-#### 13.2 Subscription Cancellation / Termination
-You can cancel your support subscription at any time. You’ll still have access to your paid service until the end of your monthly billing cycle. We do not provide refunds or credits for partial subscriptions.
-When you cancel your subscription, your account will automatically be changed to the free package at the end of your current billing cycle. The support team will also contact you in the event of termination via our website. It can tell you exactly when your account will be converted. You can not invoke a 14-day right of withdrawal because our services are online services that begin immediately after payment. A cancellation of the payment agreement via a payment service provider is generally not considered to be a termination. For the sake of customer friendliness, we evaluate cancellations of the payment agreement as immediate termination. For lack of information, we stop our work from this point on.
-
-#### 13.3 Subscription Up- & Downgrade
-If you choose to upgrade or downgrade your support package, contact our support team or change the interface settings. Your newly chosen subscription will then be activated, and the entire billing cycle will start from scratch with a direct debit of the new subscription fee.
-14. Software Licensing and Credits
-
-#### 14.1 Software Homebridge is released under the MIT License
-
-Copyright 2019 by nfarina
-The software, Homebridge, was developed by @nfarina, https://github.com/nfarina/homebridge
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-#### 14.2 Homebridge Config UI X is open source software released under the MIT license
-
-Copyright (c) 2018 Michael Kellsy & oznu <dev@oz.nu></dev@oz.nu>
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-#### 14.3 Software Host Operating System is released under the GPL LICENSE
-
-Copyright 2019 by Raspberry PI Foundation
-
-The Usage of this Software is hereby granted, free of charge, to any person obtaining a copy of the software. The software is released as Open Source under the GPL License. A free copy of the this software’s source code will be provided upon request.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-#### 15. Remedies of Customer / Limitations of Liability
+#### 13. Remedies of Customer / Limitations of Liability
 THE SOLE AND EXCLUSIVE REMEDY OF CUSTOMER AND THE SOLE AND EXCLUSIVE OBLIGATION OF SUPPLIER UNDER THE WARRANTY IN CLAUSE 16 (OR OTHERWISE) IN RESPECT OF SUPPLIER PRODUCT THAT IS CAPABLE OF BEING RETURNED TO SUPPLIER SHALL BE AS PROVIDED FOR IN CLAUSE 15. WITH RESPECT TO SUPPLIER’S NONCOMPLIANCE WITH ANY OTHER OBLIGATION OF SUPPLIER HEREUNDER, SUPPLIER MAY IN ITS SOLE DISCRETION ELECT TO CURE SUCH NONCOMPLIANCE WITHIN A REASONABLE PERIOD OF TIME. ANY ACTION BROUGHT BY CUSTOMER IN CONNECTION WITH SUCH NONCOMPLIANCE HEREUNDER MUST BE COMMENCED WITHIN SIX (6) MONTHS AFTER SUCH CAUSE OF ACTION ACCRUES OR IT WILL BE DEEMED WAIVED. SUPPLIER’S TOTAL AGGREGATE LIABILITY TO CUSTOMER UNDER, ARISING FROM OR IN CONNECTION
 WITH THIS AGREEMENT, REGARDLESS OF WHETHER SUCH LIABILITY ARISES IN CONTRACT, TORT (INCLUDING, WITHOUT LIMITATION, NEGLIGENCE OR STRICT LIABILITY) BREACH OF STATUTORY DUTY, MISREPRESENTATION OR OTHERWISE, SHALL IN NO EVENT EXCEED AMOUNTS PAID BY CUSTOMER TO SUPPLIER FOR THE SUPPLIER PRODUCTS INVOLVED, AND CUSTOMER RELEASES SUPPLIER FROM ALL CLAIMS AND LIABILITIES IN EXCESS OF THIS LIMITATION AND WAIVES ALL OTHER REMEDIES, STATUTORY OR OTHERWISE, INCLUDING, WITHOUT LIMITATION, THE REMEDY OF SPECIFIC PERFORMANCE. IN NO EVENT SHALL SUPPLIER BE LIABLE TO CUSTOMER FOR ANY CLAIM (WHETHER ARISING IN CONTRACT, TORT (INCLUDING NEGLIGENCE OR STRICT LIABILITY), BREACH OF STATUTORY DUTY, MISREPRESENTATION OR OTHERWISE) FOR (A) ANY LOSS OF PROFIT, REVENUE, ANTICIPATED SAVINGS, BUSINESS OR CONTRACT, AND (B) ANY SPECIAL, INDIRECT OR CONSEQUENTIAL LOSS. CUSTOMER ACCEPTS THAT THE LIMITATIONS AND EXCLUSIONS SET OUT IN THE AGREEMENT ARE REASONABLE HAVING REGARD TO ALL THE CIRCUMSTANCES INCLUDING, WITHOUT LIMITATION, THE CONSIDERATION. NOTWITHSTANDING ANYTHING TO THE CONTRARY IN THIS AGREEMENT, NOTHING IN THIS AGREEMENT SHALL EXCLUDE OR LIMIT IN ANY WAY SUPPLIER’S LIABILITY FOR DEATH OR PERSONAL INJURY, FRAUDULENT MISREPRESENTATION OR FOR BREACH OF ITS OBLIGATIONS UNDER §12 OF THE SALE OF GOODS ACT 1979. TO THE EXTENT THAT ANY RELEVANT JURISDICTION DOES NOT ALLOW SUPPLIER TO DISCLAIM LIABILITY FOR CERTAIN DAMAGES OUTLINED ABOVE, SUCH SPECIFIC LIMITATIONS OR EXCLUSIONS SHALL NOT APPLY.
 
-#### 16. Force Majeure
+#### 14. Force Majeure
 SUPPLIER shall be under no liability for any failure to perform any of its obligations under these Terms or any contract if and to the extent that the failure is caused by reason of any cause outside the control of the SUPPLIER. Delivery suspended or not made by reason of force majeure shall be canceled without liability, but the Terms shall otherwise remain unaffected.
 
-#### 17. Applicable law
+#### 15. Applicable law
 Contracts with customers are subject to Swiss law, excluding the UN Convention on Contracts for the International Sale of Goods.
 
-#### 18. Jurisdiction
+#### 16. Jurisdiction
 The sole court of jurisdiction is the District Court of Laufenburg.
