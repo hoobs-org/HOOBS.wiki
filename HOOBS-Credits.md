@@ -3,7 +3,7 @@
 HOOBS Hardware is Manufactured by rocketsmarthome.com
 rocketsmarthome.com is the official Manufacturer of HOOBS in a Box and HOOBS on microSD.
 Rocket Smart Home is an all-in-one home automation service provider with its own technology and certified installers.
-The Smart Home solution for home or office with intuitive user interface.Connects your home with you – Take ultimate control of your home.
+The Smart Home solution for home or office with intuitive user interface. Connects your home with you – Take ultimate control of your home.
 
 #### [homebridge.io](https://homebridge.io)
 
