@@ -1,16 +1,17 @@
-Bobby Slope - Founder and CEO - Located in Switzerland - @bobbyslope
+* Bobby Slope - Founder and CEO - Located in Switzerland - @bobbyslope
 
-Ovidiu Mija - Chief Developer - Located in Canada - @askovi
+* Ovidiu Mija - Chief Developer - Located in Canada - @askovi
 
-Michael Kellsy - Core Developer - Located in the United States - @mkellsy
+* Michael Kellsy - Core Developer - Located in the United States - @mkellsy
 
-Christine Tran - Marketing / PR - Located in Canada
+* Christine Tran - Marketing / PR - Located in Canada
 
-alexrd - Homebridge-Shelly Plugin Developer - Located in Sweden @alexrd
+* alexrd - Homebridge-Shelly Plugin Developer - Located in Sweden @alexrd
 
-Ron Polenthon - Homemanager-App for iOS Developer - Located in Germany @rpolenthon
+* Ron Polenthon - Homemanager-App for iOS Developer - Located in Germany @rpolenthon
 
 _Past Team members_
-oznu - Core Developer - Located in Australia - @oznu
 
-Fookes - Blogger - Located in UK
+* oznu - Core Developer - Located in Australia - @oznu
+
+* Fookes - Blogger - Located in UK
