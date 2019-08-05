@@ -5,6 +5,33 @@ The place of Documentation and Guidelines for Users and plugin developers
 
 ## HOOBS - the abbreviation of Homebridge Out Of the Box System
 ### Pronounced as "huːbz"
+A Homebridge stack with a interface that simplifies configuration and installing plugins. This adds a process wrapper for [Homebridge](https://github.com/nfarina/homebridge). It also adds an API that can be used as an endpoint for an application.
+
+![](docs/light/accessories.png)
+
+HOOBS is not a Homebridge plugin. It is a seperate application designed to be a parent to Homebridge. Since this is independent, it can control Homebridge. This also keeps all of the plugins in one place. No need to install plugins in the global scope, which helps keep your Homebridge server more secure.
+# Index
+Home
+1.0 News from HOOBS
+1.1 About HOOBS
+1.1 How to Support us
+1.2 Community
+2.0 HOOBS to Download
+2.1 HOOBS in a Box
+2.2 HOOBS on microSD
+3.0 How to start with HOOBS
+4.0 Certified Plugins
+5.0 Certified Accessories
+6.0 Compatible Hardware
+7.0 Plugin Developer Guidelines
+8.0 FAQ Common Issues
+99.0 Legal
+99.1 Credits
+99.2 Team
+99.3 General Terms and Conditions
+99.4 Warranty
+99.5 Shippingtime Customs Taxes
+
 
 ### About HOOBS
 HOOBS declared goal is to make Homebridge more accessible to new inexperienced users. To achieve this HOOBS aim to unify, simplify and make the Homebridge ecosystem more user-friendly.
