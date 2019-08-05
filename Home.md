@@ -37,3 +37,21 @@ Starting with a standardized installation in the form of a free downloadable ima
 HOOBS combine hardware and operating system, with server service and user interface for easy installation of your favorite plugins and guide the user with manuals and assistance.
 
 We’re a small team from around the world who are passionate about making the home that you live in a better home – a smart home. That is why we came up with the idea of developing HOOBS which is an out of the box ready to run system for Homebridge. We want to create a solution that even beginners could understand, comfortable with and get a lot of use out of. Our motivation is to serve the homebridge community with a tool that we believe will make their lives easier and we hope our goal will be reached.
+
+**HOOBS.org is a department of two4you business solution gmbh**
+
+c/o two4you business solution gmbh
+
+Burgmattstrasse 12
+
+CH-5080 Laufenburg
+
+Switzerland
+
+
+VAT Reg.: CHE-251.941.233
+
+#### [General Terms and Conditions](https://github.com/hoobs-org/HOOBS/wiki/General-Terms-and-Conditions)
+#### [Warranty](https://github.com/hoobs-org/HOOBS/wiki/General-Terms-and-Conditions)
+#### [Licence](https://github.com/hoobs-org/HOOBS/blob/master/LICENSE)
+#### [HOOBS - WIKI](https://github.com/hoobs-org/HOOBS/wiki)
