@@ -21,8 +21,9 @@ HOOBS is not a Homebridge plugin. It is a seperate application designed to be a 
 * 4.0 Certified Plugins
 * 5.0 Certified Accessories
 * 6.0 Compatible Hardware
-* 7.0 Plugin Developer Guidelines
-* 8.0 FAQ Common Issues
+* 7.0 Available languages
+* 8.0 Plugin Developer Guidelines
+* 9.0 FAQ Common Issues
 * 99.0 Legal
 * 99.1 Credits
 * 99.2 Team
