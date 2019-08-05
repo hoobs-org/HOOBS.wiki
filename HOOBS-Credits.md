@@ -1,5 +1,3 @@
-# HOOBS Credits
-
 #### [rocketsmarthome.com](https://rocketsmarthome.com)
 
 HOOBS Hardware is Manufactured by rocketsmarthome.com
