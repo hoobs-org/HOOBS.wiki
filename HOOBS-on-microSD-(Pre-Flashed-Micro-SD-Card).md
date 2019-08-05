@@ -1,4 +1,3 @@
-# HOOBS on microSD (Pre-Flashed Micro SD Card)
 for tinkerers and hobbyists
 
 ![](https://github.com/hoobs-org/HOOBS/blob/master/docs/sdc.png)
