@@ -1,4 +1,3 @@
-# HOOBS in a Box (Starter Kit)
 for the beginners
 
 ![](https://github.com/hoobs-org/HOOBS/blob/master/docs/box.png)
