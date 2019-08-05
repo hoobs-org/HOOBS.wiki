@@ -1,4 +1,3 @@
-# HOOBS to Download (Free Rpi Image)
 for the experts 
 
 ![](https://github.com/hoobs-org/HOOBS/blob/master/docs/down.png)
