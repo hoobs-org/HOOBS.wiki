@@ -1,6 +1,6 @@
 # WELCOME TO HOOBS - WIKI
 The place of Documentation and Guidelines for Users and plugin developers
-### All Documents can be found in the menu on the right side
+
 # ![](https://raw.githubusercontent.com/hoobs-org/HOOBS/master/docs/logo.png)
 
 ## HOOBS - the abbreviation of Homebridge Out Of the Box System
