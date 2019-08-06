@@ -52,7 +52,7 @@ Switzerland
 
 VAT Reg.: CHE-251.941.233
 
-#### [General Terms and Conditions](https://github.com/hoobs-org/HOOBS/wiki/General-Terms-and-Conditions)
-#### [Warranty](https://github.com/hoobs-org/HOOBS/wiki/General-Terms-and-Conditions)
+#### [General Terms and Conditions](https://github.com/hoobs-org/HOOBS/wiki/99.3-General-Terms-and-Conditions)
+#### [Warranty](https://github.com/hoobs-org/HOOBS/wiki/99.4-Warranty)
 #### [Licence](https://github.com/hoobs-org/HOOBS/blob/master/LICENSE)
 #### [HOOBS - WIKI](https://github.com/hoobs-org/HOOBS/wiki)
