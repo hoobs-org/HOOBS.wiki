@@ -23,14 +23,13 @@ HOOBS is not a Homebridge plugin. It is a seperate application designed to be a 
 * 6.0 Compatible Hardware
 * 7.0 Available languages
 * 8.0 Plugin Developer Guidelines
-* 9.0 FAQ Common Issues
+* 9.0 API Reference
 * 99.0 Legal
 * 99.1 Credits
 * 99.2 Team
 * 99.3 General Terms and Conditions
 * 99.4 Warranty
 * 99.5 Shippingtime Customs Taxes
-
 
 ### About HOOBS
 HOOBS declared goal is to make Homebridge more accessible to new inexperienced users. To achieve this HOOBS aim to unify, simplify and make the Homebridge ecosystem more user-friendly.
