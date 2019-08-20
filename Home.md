@@ -42,7 +42,7 @@ We’re a small team from around the world who are passionate about making the h
 
 c/o two4you business solution gmbh
 
-Burgmattstrasse 12
+Rhypark 8
 
 CH-5080 Laufenburg
 
