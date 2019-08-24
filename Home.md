@@ -1,57 +1,111 @@
-# WELCOME TO HOOBS - WIKI
-The place of Documentation and Guidelines for Users and plugin developers
-
 # ![](https://raw.githubusercontent.com/hoobs-org/HOOBS/master/docs/logo.png)
 
-## HOOBS - the abbreviation of Homebridge Out Of the Box System
-### Pronounced as "huːbz"
+## Welcome to HOOBS
+Pronounced as "huːbz"  
+
 HOOBS a Homebridge stack with a interface that simplifies configuration and installing plugins. This adds a process wrapper for [Homebridge](https://github.com/nfarina/homebridge). It also adds an API that can be used as an endpoint for an application.
 
-HOOBS is not a Homebridge plugin. It is a seperate application designed to be a parent to Homebridge. Since this is independent, it can control Homebridge. This also keeps all of the plugins in one place. No need to install plugins in the global scope, which helps keep your Homebridge server more secure.
-# Index
-* Home
-* 1.0 News from HOOBS
-* 1.1 About HOOBS
-* 1.1 How to Support us
-* 1.2 Community
-* 2.0 HOOBS to Download
-* 2.1 HOOBS in a Box
-* 2.2 HOOBS on microSD
-* 3.0 How to start with HOOBS
-* 4.0 Certified Plugins
-* 5.0 Certified Accessories
-* 6.0 Compatible Hardware
-* 7.0 Available languages
-* 8.0 Plugin Developer Guidelines
-* 9.0 API Reference
-* 99.0 Legal
-* 99.1 Credits
-* 99.2 Team
-* 99.3 General Terms and Conditions
-* 99.4 Warranty
-* 99.5 Shippingtime Customs Taxes
+![](https://raw.githubusercontent.com/hoobs-org/HOOBS/master/docs/light/accessories.png)
 
-### About HOOBS
-HOOBS declared goal is to make Homebridge more accessible to new inexperienced users. To achieve this HOOBS aim to unify, simplify and make the Homebridge ecosystem more user-friendly.
+HOOBS is not a Homebridge plugin. It is a seperate application designed to be a parent to Homebridge. Since this is independent, it can control Homebridge. This also keeps all of the plugins in one place. No need to install plugins in the global scope, which helps keep your Homebridge server more secure.
+
+## Introduction
+HOOBS goal is to make Homebridge more accessible to new inexperienced users and advanced users. To achieve this HOOBS' aim to unify, simplify and make the Homebridge ecosystem more user-friendly.
 Starting with a standardized installation in the form of a free downloadable image file that can be easily written to an sdcard. Up to the complete hardware solution which works out of the box.
 HOOBS combine hardware and operating system, with server service and user interface for easy installation of your favorite plugins and guide the user with manuals and assistance.
 
 We’re a small team from around the world who are passionate about making the home that you live in a better home – a smart home. That is why we came up with the idea of developing HOOBS which is an out of the box ready to run system for Homebridge. We want to create a solution that even beginners could understand, comfortable with and get a lot of use out of. Our motivation is to serve the homebridge community with a tool that we believe will make their lives easier and we hope our goal will be reached.
 
-**HOOBS.org is a department of two4you business solution gmbh**
+## News
+Stay up-to-date with the latest HOOBS news.
 
-c/o two4you business solution gmbh
+### HOOBS 3.0.0 Certified Plugins
+> Posted: 2019-08-22 by @mkellsy
 
-Rhypark 8
+HOOBS 3.0.0 now has a store like interface for plugins which allows you to click and browse without searching. This is only done with certified plugins so you don't accidentally install the wrong plugin. You can still search to find any Homebridge plugin.
 
-CH-5080 Laufenburg
+### HOOBS 3.0.0 Instance Support
+> Posted: 2019-08-21 by @mkellsy
 
-Switzerland
+HOOBS 3.0.0 can now support multiple instances.
+
+### HOOBS 3.0.0
+> Posted: 2019-08-20 by @mkellsy
+
+We started the @hoobs NPM channel. This allows up to vet and certify plugins. Plugins released under the @hoobs will be guaranteed to work, and easier to configure.
+
+### Buy HOOBS in a BOX and get HomeManager APP License for FREE
+> Posted: 2019-08-18 by @bobbyslope
+
+Buy HOOBS in a Box on our Website [hoobs.org](https://hoobs.org/product/hoobs-in-a-box/) you will get HomeManager License BASIC or PRO as a **FREE** Gift at Checkout
+
+All information about HomeManager App for iOS on [www.homemanager-app.de](www.homemanager-app.de)
+
+### HOOBS is now fully compatible with HomeManager App (iOS)
+> Posted: 2019-08-10 by @bobbyslope
+
+All HOOBS Versions v2.0.0 and newer are fully compatible with the brand-new released configuration app called 
+HomeManager for Homebridge
+
+> You can get it [on the Apple Appstore](https://apps.apple.com/app/id1440396849?fbclid=IwAR3EZRHbh3e8Is6B9MZLHlrHIGHAOBZeqTNpYhJycX3j6bk7bAZT5U1x6qo)
+
+**BASIC License** 
+* Contains everything to start with homebridge.
+* Limitations: Only one server at the same time, max 5 instances.
+
+**PRO License**
+* Everything from BASIC.
+* No limitations.
+* More exclusive features in 2019.
+
+More information about Homemanager App on their website: http://homemanager-app.de
+
+**Available for iOS on Apple Appstore**
+
+Homemanager App is developed and distributed by @rpolenthon
+
+### Version 3.0.0 - Tracking Progress on v3.0.0 Development
+> Posted: 2019-08-07 by @bobbyslope
+
+You can now keep track of the Progress on developing HOOBS v.3.0.0 
+See milestones for Tracking Progress - [Milestones](https://github.com/hoobs-org/HOOBS/milestones)
+
+### Version 3.0.0 - HOOBS Translation Help needed
+> Posted: 2019-08-06 by @bobbyslope
+
+We like to make HOOBS accessible to users as many as possible, therefor we need your help to translate HOOBS into your Language. Thanks for your Support
+
+### Version 3.0.0 - Get all News from HOOBS
+> Posted: 2019-08-06 by @bobbyslope
+
+To receive all updates and news  about HOOBS Watch and Star us on GitHub.
+ 
+### Version 3.0.0 - Enhancement preview
+> Posted: 2019-08-06 by @bobbyslope
+
+We are proud to announce following enhancements:
+
+**HOOBS Setup / Update and Migration Assistant**
+* Setup your HOOBS on Rpi directly from Setupassistant
+* Easy Update from any HOOBS Version (without reflashing SD and no HomeKit reset) v1.0/v1.0/v2.0.0/v2.1.0/v2.1.1
+* Easy Migration from your existing Homebridge Setup (without reflashing SD and no HomeKit reset)
+
+**HOOBS Core**
+* Complete UI redesign, entirely recoded in vueJS and Node
+* UI Responsive (Mobile / Tablet / Desktop)
+* Advanced Homebridge controlls: Start, Stop and Restart, Help link, Resetting, Clearing Cache.
+* Welcome Dashboard 
+_incl. Actual Weather information, Time, Sunrise & Sunset, Weather forecast, Favorite Accessories, Service Status Screen, Plugin Status screen._
+* Editable Network Connection: Wifi Settings / Ethernet
+* Preinstalled Plugins: FFMPEG (omx) / Homebridge-Lib
+* Seamless integrated Plugins: homebridge-alexa
+* System Health (CPU/RAM/MEMORY) with Detection of Hardware and OS that HOOBS is running on)
 
 
-VAT Reg.: CHE-251.941.233
+**HOOBS Certified Plugins**
+* Search of Certified Plugins / Non Certified Installation also Possible (for the Tinkerers)
+* Seamless integration of Plugin Installation / Config process without JSON Editing
+* NPM Namespace @HOOBS/[plugin] for certified Plugins (all Plugins Dev can use this as soon as their Plugin works with HOOBS Automated Config)
 
-#### [General Terms and Conditions](https://github.com/hoobs-org/HOOBS/wiki/99.3-General-Terms-and-Conditions)
-#### [Warranty](https://github.com/hoobs-org/HOOBS/wiki/99.4-Warranty)
-#### [Licence](https://github.com/hoobs-org/HOOBS/blob/master/LICENSE)
-#### [HOOBS - WIKI](https://github.com/hoobs-org/HOOBS/wiki)
+**HOOBS API**
+HOOBS API, can be used as an endpoint for an application. HOOBS API uses Express and Node.
