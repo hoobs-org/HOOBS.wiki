@@ -6,6 +6,8 @@
   * [**Upgrading HOOBS**](https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS)
   * [**Upgrading Manually**](https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually)
   * [**Installing from Scratch**](https://github.com/hoobs-org/HOOBS/wiki/2.5-Installing-from-Scratch)
+    * [**Fedora**](https://github.com/hoobs-org/HOOBS/wiki/2.5.0-Fedora)
+    * [**Debian**](https://github.com/hoobs-org/HOOBS/wiki/2.5.1-Debian)
   * [**Running HOOBS on Startup**](https://github.com/hoobs-org/HOOBS/wiki/2.6-Running-HOOBS-on-Startup)
   * [**Remote Access**](https://github.com/hoobs-org/HOOBS/wiki/2.7-Remote-Access)
 * [**User Interface**](https://github.com/hoobs-org/HOOBS/wiki/3.0-User-Interface)
