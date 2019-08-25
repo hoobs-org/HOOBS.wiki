@@ -19,11 +19,7 @@ We’re a small team from around the world who are passionate about making the h
 Stay up-to-date with the latest HOOBS news.
 
 ### HOOBS 3.0.0 Beta 5 Released
-HOOBS 3.0.0 is now in beta. Beta 5, has a huge install and initilization speed increase. You can try it out.
-
-```sh
-> sudo npm install -g --unsafe-perm @hoobs/hoobs
-```
+HOOBS 3.0.0 is now in beta. Beta 5, has a huge install and initilization speed increase. You can try it out, [Install](https://github.com/hoobs-org/HOOBS/wiki/2.5-Installing-from-Scratch) or [Upgrade](https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually).
 
 > Note: This is a beta, and should not be used in a production enviornment. Please backup all configuration files before installing.
 
