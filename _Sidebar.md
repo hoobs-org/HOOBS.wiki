@@ -10,6 +10,8 @@
     * [**Fedora**](https://github.com/hoobs-org/HOOBS/wiki/2.5.1-Fedora)
     * [**Debian**](https://github.com/hoobs-org/HOOBS/wiki/2.5.2-Debian)
   * [**Running HOOBS on Startup**](https://github.com/hoobs-org/HOOBS/wiki/2.6-Running-HOOBS-on-Startup)
+    * [**Fedora**](https://github.com/hoobs-org/HOOBS/wiki/2.6.0-Fedora)
+    * [**Debian**](https://github.com/hoobs-org/HOOBS/wiki/2.6.1-Debian)
   * [**Remote Access**](https://github.com/hoobs-org/HOOBS/wiki/2.7-Remote-Access)
 * [**User Interface**](https://github.com/hoobs-org/HOOBS/wiki/3.0-User-Interface)
   * [**Administrator Account**](https://github.com/hoobs-org/HOOBS/wiki/3.1-Administrator-Account)
