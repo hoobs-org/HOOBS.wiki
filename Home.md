@@ -18,6 +18,63 @@ We’re a small team from around the world who are passionate about making the h
 ## News
 Stay up-to-date with the latest HOOBS news.
 
+### HOOBS 3.0.0 Public Beta Released
+> Posted: 2019-08-27 by @bobby slope
+
+Dear Homebridge Community,
+We are ready to test the Beta for HOOBS v3 (Homebridge out of the Box Version 3.0.0)
+If you want to take part in the beta testing of Version 3.0.0 you can install it or make an upgrade following the instructions here:
+
+##WE STRONGLY RECOMMEND TO MAKE A BACKUP OF YOUR SDCARD AND/OR AT LEAST YOUR CONFIG FILE
+##WE GRANT NO WARRANTY THAT YOUR SETUP WORKS PERFECTLY AFTER UPGRADE / MIGRATION - ITS A BETA!
+
+**Using the Upgrade and Migration Utility Plugin:**
+Following these instructions: [https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS](https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS)
+**Upgrade or Install Manually (Experts ONLY)**
+Following these instructions: [https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually](https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually)
+
+#FIRST BOOT AFTER MIGRATION OR UPGRADE TAKES 3-10 MINUTES TO SETUP NEW VERSION - BE PATIENT
+
+#Enhancements of Version 3.0.0 Beta
+HOOBS Setup / Update and Migration Assistant
+Plugin for HOOBS v2.1.1 to upgrade to HOOBS Version 3.0.0 Beta
+Search for Plugin: Homebridge to Hoobs Migration Utility
+https://github.com/hoobs-org/hoobs-upgrade/blob/master/README.md
+
+Upgrade your HOOBS directly with the HOOBS Upgrade Utility for Homebridge
+Easy Upgrade from any HOOBS Version (without reflashing SD and no HomeKit reset) v1.0/v1.0/v2.0.0/v2.1.0/v2.1.1
+Easy Migration from any existing Homebridge Setup (without reflashing SD and no HomeKit reset)
+incl. Plugins and Config
+
+#HOOBS Core
+Complete UI redesign, entirely recoded in vueJS and Node
+UI Responsive (Mobile / Tablet / Desktop)
+Advanced Homebridge controlls: Start, Stop and Restart, Help link, Resetting, Clearing Cache.
+Welcome Dashboard incl. Actual Weather information, Weather forecast, Favorite Accessories,
+System Health (CPU/RAM/MEMORY) with Detection of Hardware and OS that HOOBS is running on)
+
+#HOOBS Certified Plugins
+
+Search of Certified Plugins / Non Certified Installation also Possible (for the Tinkerers)
+Seamless integration of Plugin Installation / Config process without JSON Editing
+NPM Namespace @HOOBS/[plugin] for certified Plugins (all Plugins Dev can use this as soon as their Plugin works with HOOBS Automated Config)
+
+#Certified Plugins comes with V3.0.0 Beta
+@HOOBS/Wink https://github.com/hoobs-org/homebridge-wink/blob/master/README.md
+@HOOBS/Nest https://github.com/hoobs-org/homebridge-nest
+@HOOBS/Chamberlain https://github.com/hoobs-org/homebridge-chamberlain/blob/master/README.md
+@HOOBS/Google Home https://github.com/hoobs-org/homebridge-google/blob/master/README.md
+
+#Issue Reporting 
+Issue Reporting for Beta Testers directly on Github: https://github.com/hoobs-org/HOOBS/issues
+Thank you for helping us make the Homebridge experience better, day by day.
+Plugin developers,
+To get more information on how to get your plugin HOOBS certified, please
+contact us via email at plugindev@hoobs.org
+
+Cheers,
+Your HOOBS Dev-team
+
 ### HOOBS 3.0.0 Beta 5 Released
 HOOBS 3.0.0 is now in beta. Beta 5, has a huge install and initilization speed increase. You can try it out, [Install](https://github.com/hoobs-org/HOOBS/wiki/2.5-Installing-from-Scratch) or [Upgrade](https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually).
 
