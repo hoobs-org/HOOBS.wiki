@@ -11,7 +11,6 @@
     * [**Debian**](https://github.com/hoobs-org/HOOBS/wiki/2.5.2-Debian-Installation)
   * [**HOOBS Service**](https://github.com/hoobs-org/HOOBS/wiki/2.6-Running-HOOBS-on-Startup)
   * [**Remote Access**](https://github.com/hoobs-org/HOOBS/wiki/2.7-Remote-Access)
-    * [**macOS**](https://github.com/hoobs-org/HOOBS/wiki/2.7.0-macOS-Remote-Access)
 * [**User Interface**](https://github.com/hoobs-org/HOOBS/wiki/3.0-User-Interface)
   * [**Administrator Account**](https://github.com/hoobs-org/HOOBS/wiki/3.1-Administrator-Account)
   * [**Status Dashboard**](https://github.com/hoobs-org/HOOBS/wiki/3.2-Status-Dashboard)
