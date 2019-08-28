@@ -21,9 +21,8 @@ Stay up-to-date with the latest HOOBS news.
 
 ### FIX URGENT ISSUE V3.0.0 BETA UPGRADE
 > Posted: 2019-08-28 by @bobby slope
-While upgrading it overwrites the username that looks like a MAC Adress eg:CC:22:3D:E3:CE:31
-Please copy this from your old v2.1.1 config to paste it into config of v.3.0.0 beta after upgrade
-We are on this now to solve that issue. We keep you updated
+We fixed an Issue that disconnects Homebridge from Homekit after Upgrade.
+All Upgrades work fine from now on without Homekit Connection loss
 
 ### HOOBS 3.0.0 Public Beta Released
 > Posted: 2019-08-27 by @bobby slope
