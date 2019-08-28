@@ -18,6 +18,13 @@ We’re a small team from around the world who are passionate about making the h
 ## News
 Stay up-to-date with the latest HOOBS news.
 
+
+### FIX URGENT ISSUE V3.0.0 BETA UPGRADE
+> Posted: 2019-08-28 by @bobby slope
+While upgrading it overwrites the username that looks like a MAC Adress eg:CC:22:3D:E3:CE:31
+Please copy this from your old v2.1.1 config to paste it into config of v.3.0.0 beta after upgrade
+We are on this now to solve that issue. We keep you updated
+
 ### HOOBS 3.0.0 Public Beta Released
 > Posted: 2019-08-27 by @bobby slope
 
