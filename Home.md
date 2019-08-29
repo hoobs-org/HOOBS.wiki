@@ -21,6 +21,7 @@ Stay up-to-date with the latest HOOBS news.
 
 ### FIX URGENT ISSUE V3.0.0 BETA UPGRADE
 > Posted: 2019-08-28 by @bobby slope
+
 We fixed an Issue that disconnects Homebridge from Homekit after Upgrade.
 All Upgrades work fine from now on without Homekit Connection loss
 
