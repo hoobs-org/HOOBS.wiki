@@ -81,6 +81,8 @@ Cheers,
 Your HOOBS Dev-team
 
 ### HOOBS 3.0.0 Beta 5 Released
+> Posted: 2019-08-22 by @mkellsy
+
 HOOBS 3.0.0 is now in beta. Beta 5, has a huge install and initilization speed increase. You can try it out, [Install](https://github.com/hoobs-org/HOOBS/wiki/2.5-Installing-from-Scratch) or [Upgrade](https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually).
 
 > Note: This is a beta, and should not be used in a production enviornment. Please backup all configuration files before installing.
