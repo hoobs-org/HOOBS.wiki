@@ -35,23 +35,21 @@ If you want to take part in the beta testing of Version 3.0.0 you can install it
 
 **WE STRONGLY RECOMMEND TO MAKE A BACKUP OF YOUR SDCARD AND/OR AT LEAST YOUR CONFIG FILE WE GRANT NO WARRANTY THAT YOUR SETUP WORKS PERFECTLY AFTER UPGRADE / MIGRATION - ITS A BETA!**
 
-**Using the Upgrade and Migration Utility Plugin:**
+**Using the Upgrade and Migration Utility Plugin:**  
 Following these instructions: [https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS](https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS)
-**Upgrade or Install Manually (Experts ONLY)**
+
+**Upgrade or Install Manually**  
 Following these instructions: [https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually](https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually)
 
 **FIRST BOOT AFTER MIGRATION OR UPGRADE TAKES 3-10 MINUTES TO SETUP NEW VERSION - BE PATIENT**
 
 #### Version 3.0.0 Beta Enhancements
-HOOBS Setup / Update and Migration Assistant
-Plugin for HOOBS v2.1.1 to upgrade to HOOBS Version 3.0.0 Beta
-Search for Plugin: Homebridge to Hoobs Migration Utility
-https://github.com/hoobs-org/hoobs-upgrade/blob/master/README.md
-
-Upgrade your HOOBS directly with the HOOBS Upgrade Utility for Homebridge
-Easy Upgrade from any HOOBS Version (without reflashing SD and no HomeKit reset) v1.0/v1.0/v2.0.0/v2.1.0/v2.1.1
-Easy Migration from any existing Homebridge Setup (without reflashing SD and no HomeKit reset)
-incl. Plugins and Config
+* HOOBS Setup / Update and Migration Assistant
+* Plugin for HOOBS v2.1.1 to upgrade to HOOBS Version 3.0.0 Beta
+* Search for Plugin: Homebridge to [HOOBS Migration Utility](https://github.com/hoobs-org/hoobs-upgrade/blob/master/README.md)
+* Upgrade your HOOBS directly with the HOOBS Upgrade Utility for Homebridge
+* Easy Upgrade from any HOOBS Version (without re-flashing SD and no HomeKit reset) v1.0/v1.0/v2.0.0/v2.1.0/v2.1.1
+* Easy Migration from any existing Homebridge Setup (without re-flashing SD and no HomeKit reset) including plugins and configuration.
 
 #### HOOBS Core
 Complete UI redesign, entirely recoded in vueJS and Node
