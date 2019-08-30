@@ -52,32 +52,32 @@ Following these instructions: [https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgra
 * Easy Migration from any existing Homebridge Setup (without re-flashing SD and no HomeKit reset) including plugins and configuration.
 
 #### HOOBS Core
-Complete UI redesign, entirely recoded in vueJS and Node
-UI Responsive (Mobile / Tablet / Desktop)
-Advanced Homebridge controlls: Start, Stop and Restart, Help link, Resetting, Clearing Cache.
-Welcome Dashboard incl. Actual Weather information, Weather forecast, Favorite Accessories,
-System Health (CPU/RAM/MEMORY) with Detection of Hardware and OS that HOOBS is running on)
+* Complete UI redesign, entirely wrote in Vue.
+* UI Responsive (Mobile / Tablet / Desktop)
+* Advanced Homebridge controls: Start, Stop and Restart, Help link, Resetting and Clearing Cache.
+* Dashboard with: Weather Information, Favorite Accessories and Server Status.
+* System Health (CPU, RAM and Memory) with OS and hardware detection.
 
 #### HOOBS Certified Plugins
 
-Search of Certified Plugins / Non Certified Installation also Possible (for the Tinkerers)
-Seamless integration of Plugin Installation / Config process without JSON Editing
-NPM Namespace @HOOBS/[plugin] for certified Plugins (all Plugins Dev can use this as soon as their Plugin works with HOOBS Automated Config)
+* Search for plugins and we will let you know if they are @HOOBS Certified.
+* Seamless plugin configuration with @HOOBS Certified plugins.
+* NPM namespace @hoobs/[plugin] for certified Plugins.
 
 #### Certified Plugins comes with V3.0.0 Beta
-@HOOBS/Wink https://github.com/hoobs-org/homebridge-wink/blob/master/README.md
-@HOOBS/Nest https://github.com/hoobs-org/homebridge-nest
-@HOOBS/Chamberlain https://github.com/hoobs-org/homebridge-chamberlain/blob/master/README.md
-@HOOBS/Google Home https://github.com/hoobs-org/homebridge-google/blob/master/README.md
+* [@hoobs/wink](https://github.com/hoobs-org/homebridge-wink/blob/master/README.md)
+* [@hoobs/nest](https://github.com/hoobs-org/homebridge-nest)
+* [@hoobs/chamberlain](https://github.com/hoobs-org/homebridge-chamberlain/blob/master/README.md)
+* [@hoobs/google-home](https://github.com/hoobs-org/homebridge-google/blob/master/README.md)
 
 #### Issue Reporting 
-Issue Reporting for Beta Testers directly on Github: https://github.com/hoobs-org/HOOBS/issues
+Issue Reporting for Beta Testers directly on [GitHub](https://github.com/hoobs-org/HOOBS/issues).  
 Thank you for helping us make the Homebridge experience better, day by day.
-Plugin developers,
-To get more information on how to get your plugin HOOBS certified, please
-contact us via email at plugindev@hoobs.org
 
-Cheers,
+Plugin developers,  
+To get more information on how to get your plugin HOOBS certified, please contact us via email at plugindev@hoobs.org
+
+Cheers,  
 Your HOOBS Dev-team
 
 ### HOOBS 3.0.0 Beta 5 Released
