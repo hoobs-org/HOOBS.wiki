@@ -36,10 +36,10 @@ If you want to take part in the beta testing of Version 3.0.0 you can install it
 **WE STRONGLY RECOMMEND TO MAKE A BACKUP OF YOUR SDCARD AND/OR AT LEAST YOUR CONFIG FILE WE GRANT NO WARRANTY THAT YOUR SETUP WORKS PERFECTLY AFTER UPGRADE / MIGRATION - ITS A BETA!**
 
 **Using the Upgrade and Migration Utility Plugin:**  
-Following these instructions: [https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS](https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS)
+Following these [instructions](https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS).
 
 **Upgrade or Install Manually**  
-Following these instructions: [https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually](https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually)
+Following these [instructions](https://github.com/hoobs-org/HOOBS/wiki/2.4-Upgrading-Manually).
 
 **FIRST BOOT AFTER MIGRATION OR UPGRADE TAKES 3-10 MINUTES TO SETUP NEW VERSION - BE PATIENT**
 
