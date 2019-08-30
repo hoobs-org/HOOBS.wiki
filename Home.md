@@ -33,8 +33,7 @@ Dear Homebridge Community,
 We are ready to test the Beta for HOOBS v3 (Homebridge out of the Box Version 3.0.0) . 
 If you want to take part in the beta testing of Version 3.0.0 you can install it or make an upgrade following the instructions here:
 
-**WE STRONGLY RECOMMEND TO MAKE A BACKUP OF YOUR SDCARD AND/OR AT LEAST YOUR CONFIG FILE**  
-**WE GRANT NO WARRANTY THAT YOUR SETUP WORKS PERFECTLY AFTER UPGRADE / MIGRATION - ITS A BETA!**
+**WE STRONGLY RECOMMEND TO MAKE A BACKUP OF YOUR SDCARD AND/OR AT LEAST YOUR CONFIG FILE WE GRANT NO WARRANTY THAT YOUR SETUP WORKS PERFECTLY AFTER UPGRADE / MIGRATION - ITS A BETA!**
 
 **Using the Upgrade and Migration Utility Plugin:**
 Following these instructions: [https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS](https://github.com/hoobs-org/HOOBS/wiki/2.3-Upgrading-HOOBS)
