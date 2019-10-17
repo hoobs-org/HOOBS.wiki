@@ -28,7 +28,7 @@
   * [**Certified Hardware**](https://github.com/hoobs-org/HOOBS/wiki/5.1-Certified-Hardware)
   * [**Certified Accessories**](https://github.com/hoobs-org/HOOBS/wiki/5.2-Certified-Accessories)
 * [**Developers**](https://github.com/hoobs-org/HOOBS/wiki/6.0-Developers)
-  * [**Command Line Interface**](https://github.com/hoobs-org/HOOBS/wiki/6.1-Command-Line-Interface)
+  * [**Command Line**](https://github.com/hoobs-org/HOOBS/wiki/6.1-Command-Line-Interface)
   * [**Architecture**](https://github.com/hoobs-org/HOOBS/wiki/6.2-Architecture)
   * [**API Reference**](https://github.com/hoobs-org/HOOBS/wiki/6.3-API-Reference)
   * [**Developing Plugins**](https://github.com/hoobs-org/HOOBS/wiki/6.4-Developing-Plugins)
