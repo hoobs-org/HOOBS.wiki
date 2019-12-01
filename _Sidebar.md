@@ -12,6 +12,7 @@
       * [**Access**](https://github.com/hoobs-org/HOOBS/wiki/2.7.0-macOS-Remote-Access)
     * [**Fedora & Red Hat**](https://github.com/hoobs-org/HOOBS/wiki/2.5.1-Fedora-Installation)
     * [**Debian & Raspbian**](https://github.com/hoobs-org/HOOBS/wiki/2.5.2-Debian-Installation)
+    * [**Installing Manually**](https://github.com/hoobs-org/HOOBS/wiki/2.5.3-Installing-Manually)
   * [**Remote Access**](https://github.com/hoobs-org/HOOBS/wiki/2.7-Remote-Access)
 * [**User Interface**](https://github.com/hoobs-org/HOOBS/wiki/3.0-User-Interface)
   * [**Administrator Account**](https://github.com/hoobs-org/HOOBS/wiki/3.1-Administrator-Account)
