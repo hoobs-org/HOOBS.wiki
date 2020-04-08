@@ -1,6 +1,5 @@
 * [**Welcome**](https://github.com/hoobs-org/HOOBS/wiki)
 * [**Community**](https://github.com/hoobs-org/HOOBS/wiki/1.0-Community)
-* [**News**](https://github.com/hoobs-org/HOOBS/wiki/1.1-News)
 * [**Getting Started**](https://support.hoobs.org/docs/5e763b10e87d1e02b6c19d29)
   * [**HOOBS Box**](https://support.hoobs.org/docs/5e763d06e87d1e02b6c19d30)
   * [**HOOBS SD Card**](https://support.hoobs.org/docs/5e763d92e87d1e02b6c19d31)
