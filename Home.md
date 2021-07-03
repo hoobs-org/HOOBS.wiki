@@ -1,16 +1,25 @@
-![](https://raw.githubusercontent.com/hoobs-org/HOOBS/master/docs/logo.png)
-## Welcome to HOOBS
-Pronounced as "huːbz"  
+# ![](https://raw.githubusercontent.com/hoobs-org/HOOBS/master/docs/logo.png)
 
-HOOBS a Homebridge stack with a interface that simplifies configuration and installing plugins. This adds a process wrapper for [Homebridge](https://github.com/nfarina/homebridge). It also adds an API that can be used as an endpoint for an application.
+Pronounced as "huːbz"
 
-[![](https://raw.githubusercontent.com/hoobs-org/HOOBS/master/docs/product-video.gif)](https://www.youtube.com/watch?v=Ze2IWqhpu58)
+Build your Smart Home with HOOBS. Connect over 2,000 Accessories from your favorite ecosystems.
 
-HOOBS is not a Homebridge plugin. It is a seperate application designed to be a parent to Homebridge. Since this is independent, it can control Homebridge. This also keeps all of the plugins in one place. No need to install plugins in the global scope, which helps keep your Homebridge server more secure.
+![](https://raw.githubusercontent.com/hoobs-org/HOOBS/development/screenshot.png)
 
-## Introduction
-HOOBS goal is to make Homebridge more accessible to new inexperienced users and advanced users. To achieve this HOOBS' aim to unify, simplify and make the Homebridge ecosystem more user-friendly.
-Starting with a standardized installation in the form of a free downloadable image file that can be easily written to an sdcard. Up to the complete hardware solution which works out of the box.
-HOOBS combine hardware and operating system, with server service and user interface for easy installation of your favorite plugins and guide the user with manuals and assistance.
+## What is HOOBS?
+HOOBS out of the box, or HOOBS for short , is a plug and play hub that makes smart accessories compatible with your favorite ecosystem. Whether you prefer Apple Homekit™, Google Home™, or Amazon Alexa™, you’re unlikely to find compatible accessories and services that all work together nicely under one roof. We believe your choice of an ecosystem should not dictate which accessories you can purchase and use.
 
-We’re a small team from around the world who are passionate about making the home that you live in a better home – a smart home. That is why we came up with the idea of developing HOOBS which is an out of the box ready to run system for Homebridge. We want to create a solution that even beginners could understand, comfortable with and get a lot of use out of. Our motivation is to serve the homebridge community with a tool that we believe will make their lives easier and we hope our goal will be reached.
+**HOOBS** aims to unify and simplify your smart home. It is designed to be accessible for beginners, yet robust and versatile for advanced users, opening a world of possibilities for automating your home.
+
+## HOOBS Community
+[HOOBS Website](https://hoobs.org)  
+[HOOBS Support](https://support.hoobs.org)  
+[Plugin Community](https://plugins.hoobs.org)  
+
+## Legal
+HOOBS™ Inc. CP 3211 L’Assomption, QC J5W 4M9, Canada
+
+HOOBS™ and the HOOBS™ logo are registered trademarks of HOOBS™ Inc.  
+Copyright (C) 2020 HOOBS™ Inc. All rights reserved.
+
+> The products supplied are not certified for/to use with products of Apple Inc. / Alphabet Inc. / Google LLC / Amazon.com, Inc. HOOBS™ assumes no liability for wrong use of delivered products in connection with products from Apple Inc. / Alphabet Inc. / Google LLC / Amazon.com, Inc. or any other third party product. A warranty for legal deficiencies is excluded. HOOBS™ is not in any way afflilated or endorsed by Apple Inc. / Alphabet Inc. / Google LLC / Amazon.com, Inc. or any subsidiary companies related to companies mentioned.
